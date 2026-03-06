@@ -1,0 +1,65 @@
+\documentclass[a4paper,11pt]{jsarticle}
+\usepackage[utf8]{inputenc}
+\usepackage{otf}
+\usepackage{amsmath,amssymb,amsfonts} %数式を用いいるため
+\usepackage{url} %参考文献のため
+\usepackage{cite} %引用するため
+\usepackage[dvipdfmx]{graphicx}
+\usepackage{float}
+
+%%%%%%%%%%%%%%%%タイトル%%%%%%%%%%%%
+\begin{document}
+
+\begin{flushright}
+    \today
+\end{flushright}
+\begin{center}
+    \huge{Erica 導入の流れ}
+\end{center}
+\begin{center}
+    
+\end{center}
+\begin{flushright}
+    理学研究科物理学専攻 櫛田研究室\\
+    松下拓泰{(5CSNM021)}
+\end{flushright}
+%%%%%%%%%%%%目次%%%%%%%%%%%%%%%
+%\tableofcontents
+%%%%図目次%%%%
+%\listoffigures
+%%%%表目次%%%%
+%\listoffigures
+
+%%%%%%%%%ここから本文%%%%%%%%%%%
+\section{下準備}
+櫛田研究室内のパソコンerica$(192.168.11.39)$にシミュレーションツールEricaの
+導入までの流れを説明する。
+
+Ericaを入れるにあたって、事前にGeant4、ROOT、BOOST Libraryの3つを入れていく必要が
+あるため、まずはこの3つを入れるところから説明する。
+
+\section{Versionの確認}
+この章では、Geant4、ROOTおよびBOOST Libraryの3つの各バージョンについて確認する。
+
+\[ \rm{Geaant4} - version11.3.2\]
+\[ \rm{ROOT} - version6.32.04\]
+\[ \rm{BOOST Library} - version1.87.0\]
+上記がインストールしなければならないバージョンである。基本的に上記のバージョンであれば
+この後、記述するEricaのビルドでエラーは特に発生しない。しかし、それ以外のバージョンをインストールした場合、
+Ericaをビルドする際に、エラーをはかれてしまうことがある。ROOT-v6.36.00をインストールしてみたが、多くのエラーが
+発生し、Ericaのほとんどを書き換えることになりそうであったため、個人的にはあまりオススメはしない。
+
+\section{ディレクトリの見取り図}
+今回のEricaのインストールにあたり、ディレクトリの案内図を置いておく。
+
+
+
+%%%%%%参考文献%%%%%%%%%%
+%\begin{thebibliography} {9}
+
+    %\bibitem{sannkou}参考文献 著者{(出版日)}「著書」
+    %\url{}{(2025/05/23閲覧)}
+
+%\end{thebibliography}
+%%%%%%%%%%%%%%%%%%%%%
+\end{document}
